@@ -4,6 +4,8 @@ Format: `tanggal | siapa | apa | langkah berikut`. Maksimal dua kalimat per bari
 
 2026-11-29 | pemilik+Claude | Repo dibuat dengan kerangka (BRIEF, sumber, data, inbox, naskah, skill, aturan sumber-wajib). Isi tugas belum diketahui | Istri memotret instruksi tugas; isi BRIEF.md.
 
+2026-11-29 | pemilik+Claude | Ditambahkan: tanya identitas di awal sesi (Sabilla/Ahnaf), skill cari-unduh-sumber (cari, verifikasi DOI, unduh legal; bila diblokir minta Sabilla mengunduh) | Sabilla mulai dari PANDUAN_ISTRI.md.
+
 ## Daftar tahap
 
 - [ ] BRIEF terisi

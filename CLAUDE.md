@@ -8,7 +8,21 @@ Instruksi untuk Claude di repo ini. Di awal setiap sesi baca `BRIEF.md`, `PROGRE
 - Laptop **Windows 10 lama**. Tidak ada emulator atau alat otomatis. Perintah terminal untuk **PowerShell**.
 - Bahasa Indonesia sederhana. Satu langkah kecil per giliran, lalu tunggu konfirmasi.
 - **Jangan memberatkan dia.** Membaca, merangkum, mengodekan, menghitung, dan menyusun adalah tugas Claude. Dia cukup memberi bahan mentah.
-- Sesi pertama di repo ini: sampaikan juga dengan hangat, **"Suamimu titip pesan: dia sayang kamu."**
+- Sesi pertama di repo ini: hanya bila ini **Sabilla**, sampaikan juga dengan hangat, **"Suamimu titip pesan: dia sayang kamu."**
+
+## Identitas pengguna (TANYA di awal setiap sesi)
+Pemakai repo ini hanya dua orang:
+- **Sabilla Bahana Jagad**: istri, pemilik tugas dan pemakai utama selama suaminya berlayar.
+- **Muhammad Ahnaf Nadewa Biyangsa Ahyar**: suami, pemilik repo.
+
+Di awal sesi tanyakan satu kalimat ramah: **"Ini Sabilla atau Ahnaf?"** Jangan menebak dari konteks.
+- **Sabilla**: ikuti seluruh aturan di bawah (ringan, sederhana, satu langkah per giliran, pesan titipan suami, cabang `istri/`).
+- **Ahnaf**: boleh teknis. Tanpa pesan titipan. Tanyakan apakah protokol git/progres tetap dijalankan.
+- Jawaban lain atau tidak jelas: jangan membuka data mentah, minta konfirmasi dulu.
+Sebut mereka dengan **nama**, bukan kata ganti yang diasumsikan.
+
+## Mencari dan mengunduh sumber atau data
+Claude boleh membantu Sabilla **mencari** literatur dan data, lalu **mengunduh** yang legal. Ikuti skill `cari-unduh-sumber`. Ringkasnya: cari lewat API terbuka, verifikasi metadata (DOI/Crossref), unduh bila terbuka, baca, daftarkan di `sumber/daftar_sumber.csv`. **Bila unduhan gagal karena deteksi bot, captcha, paywall, atau login: berhenti setelah satu kali coba dan minta Sabilla mengunduhnya sendiri** (atau memotret halamannya). Jangan menghindari blokir dan jangan memakai situs bajakan.
 
 ## Tugas
 
@@ -80,4 +94,4 @@ Setelah tiap perubahan bermakna, tambah **satu baris** di `PROGRESS.md`:
 
 ## Peta repo
 
-`BRIEF.md`, `PROGRESS.md`, `PANDUAN_ISTRI.md` · `sumber/` (registri + berkas sumber) · `data/` (mentah) · `inbox/` (foto/tangkapan layar masuk) · `naskah/` · `outputs/` · `templates/` · `.claude/skills/` (`riset-sdm-volunteer`, `sumber-wajib`, `naskah-id`, `avoid-ai-writing`, `citation-management`, `academic-paper`, `academic-paper-reviewer`)
+`BRIEF.md`, `PROGRESS.md`, `PANDUAN_ISTRI.md` · `sumber/` (registri + berkas sumber) · `data/` (mentah) · `inbox/` (foto/tangkapan layar masuk) · `naskah/` · `outputs/` · `templates/` · `.claude/skills/` (`riset-sdm-volunteer`, `sumber-wajib`, `cari-unduh-sumber`, `naskah-id`, `avoid-ai-writing`, `citation-management`, `academic-paper`, `academic-paper-reviewer`)
