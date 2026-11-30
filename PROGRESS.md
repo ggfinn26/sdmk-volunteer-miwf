@@ -8,15 +8,16 @@ Format: `tanggal | siapa | apa | langkah berikut`. Maksimal dua kalimat per bari
 
 ## Daftar tahap
 
-- [ ] BRIEF terisi
-- [ ] Topik dan pertanyaan penelitian disepakati
-- [ ] Desain (metode, narasumber, instrumen)
+- [x] BRIEF terisi (sebagian, dari penjelasan Sabilla)
+- [x] Topik dan pertanyaan penelitian disepakati (dari proposal)
+- [x] Desain (metode, narasumber, instrumen)
 - [ ] Sumber terkumpul dan terbaca
-- [ ] Data terkumpul
-- [ ] Analisis
-- [ ] Draf
+- [x] Data terkumpul (8 respons Google Form, di luar repo)
+- [x] Analisis (awal)
+- [x] Draf (di luar repo)
 - [ ] Cek sumber dan sitasi
 - [ ] Naskah akhir + catatan penggunaan AI
 
 2026-11-30 | Sabilla+Claude | BRIEF diisi sebagian dari penjelasan Sabilla: artikel jurnal, templat tugas Marina Abramović, lapor malam ini | Sabilla kirim proposal, hasil Google Form, dan artikel Marina Abramović.
 2026-11-30 | Sabilla+Claude | Proposal dibaca; 8 respons Google Form dianalisis awal dengan VFI (hasil disimpan di luar repo karena repo publik) | Sabilla kirim artikel Marina; repo dijadikan privat.
+2026-11-30 | Sabilla+Claude | Draf artikel jurnal lengkap (±4.800 kata, templat artikel Marina) dibuat; disimpan di luar repo karena memuat kutipan responden dan repo publik. 16 pustaka belum diverifikasi Claude (jaringan ke OpenAlex diblokir) | Sabilla cek kutipan dan pustaka; repo dijadikan privat lalu artikel disimpan ke naskah/.
