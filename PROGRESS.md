@@ -17,3 +17,5 @@ Format: `tanggal | siapa | apa | langkah berikut`. Maksimal dua kalimat per bari
 - [ ] Draf
 - [ ] Cek sumber dan sitasi
 - [ ] Naskah akhir + catatan penggunaan AI
+
+2026-11-30 | Sabilla+Claude | BRIEF diisi sebagian dari penjelasan Sabilla: artikel jurnal, templat tugas Marina Abramović, lapor malam ini | Sabilla kirim proposal, hasil Google Form, dan artikel Marina Abramović.
